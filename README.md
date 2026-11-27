@@ -2,7 +2,7 @@
 
 A cinematic dark editorial portfolio showcasing exploratory data analysis, interactive Power BI dashboards, and web application development.
 
-**Live site:** [https://YOUR-SITE-URL/](https://YOUR-SITE-URL/)
+**Live site:** [https://chanchal-malviya-portfolio.vercel.app/](https://chanchal-malviya-portfolio.vercel.app/)
 
 ## Tech Stack
 
