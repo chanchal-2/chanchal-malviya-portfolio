@@ -144,7 +144,7 @@ export default function About() {
               {aboutPortrait ? (
                 <img
                   src={aboutPortrait}
-                  alt={`${personalInfo.name} — portrait`}
+                  alt="Chanchal Malviya — Data Analyst, TAP Academy student"
                   className="w-full h-auto object-contain [filter:drop-shadow(0_30px_50px_rgba(0,0,0,0.7))] select-none"
                 />
               ) : (
